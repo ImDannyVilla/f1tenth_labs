@@ -1,0 +1,9 @@
+build/
+install/
+log/
+.venv/
+.idea/
+cmake-build-debug/
+__pycache__/
+*.pyc
+
