@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/lab1_pkg2/lab1_pkg2.egg-info/PKG-INFO
+../../build/lab1_pkg2/lab1_pkg2.egg-info/SOURCES.txt
+../../build/lab1_pkg2/lab1_pkg2.egg-info/dependency_links.txt
+../../build/lab1_pkg2/lab1_pkg2.egg-info/entry_points.txt
+../../build/lab1_pkg2/lab1_pkg2.egg-info/requires.txt
+../../build/lab1_pkg2/lab1_pkg2.egg-info/top_level.txt
+../../build/lab1_pkg2/lab1_pkg2.egg-info/zip-safe
+lab1_pkg2/__init__.py
+resource/lab1_pkg2
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

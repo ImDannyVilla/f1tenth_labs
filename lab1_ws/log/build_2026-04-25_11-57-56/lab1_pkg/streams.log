@@ -1,0 +1,27 @@
+[0.012s] Invoking command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2:/opt/ros/humble PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg -- -j16 -l16
+[0.098s] [100%] Built target talker
+[0.098s] [100%] Built target relay
+[0.195s] Invoked command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2:/opt/ros/humble PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg -- -j16 -l16
+[0.203s] Invoking command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2:/opt/ros/humble PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg
+[0.209s] -- Install configuration: ""
+[0.209s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/lib/lab1_pkg/talker
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/lib/lab1_pkg/relay
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/lib/lab1_pkg/scripts
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg//launch
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg//launch/lab1_launch.py
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/ament_index/resource_index/package_run_dependencies/lab1_pkg
+[0.210s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/ament_index/resource_index/parent_prefix_path/lab1_pkg
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/environment/ament_prefix_path.sh
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/environment/ament_prefix_path.dsv
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/environment/path.sh
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/environment/path.dsv
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/local_setup.bash
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/local_setup.sh
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/local_setup.zsh
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/local_setup.dsv
+[0.211s] -- Installing: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/package.dsv
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/ament_index/resource_index/packages/lab1_pkg
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/cmake/lab1_pkgConfig.cmake
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/cmake/lab1_pkgConfig-version.cmake
+[0.211s] -- Up-to-date: /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg/share/lab1_pkg/package.xml
+[0.212s] Invoked command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2:/opt/ros/humble PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg

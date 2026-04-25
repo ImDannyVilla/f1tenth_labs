@@ -1,0 +1,33 @@
+[0.423s] Invoking command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/src/lab1_pkg2': PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lab1_pkg2 build --build-base /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build install --record /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/install.log --single-version-externally-managed install_data
+[0.578s] running egg_info
+[0.579s] creating ../../build/lab1_pkg2/lab1_pkg2.egg-info
+[0.579s] writing ../../build/lab1_pkg2/lab1_pkg2.egg-info/PKG-INFO
+[0.579s] writing dependency_links to ../../build/lab1_pkg2/lab1_pkg2.egg-info/dependency_links.txt
+[0.579s] writing entry points to ../../build/lab1_pkg2/lab1_pkg2.egg-info/entry_points.txt
+[0.579s] writing requirements to ../../build/lab1_pkg2/lab1_pkg2.egg-info/requires.txt
+[0.579s] writing top-level names to ../../build/lab1_pkg2/lab1_pkg2.egg-info/top_level.txt
+[0.579s] writing manifest file '../../build/lab1_pkg2/lab1_pkg2.egg-info/SOURCES.txt'
+[0.580s] reading manifest file '../../build/lab1_pkg2/lab1_pkg2.egg-info/SOURCES.txt'
+[0.580s] writing manifest file '../../build/lab1_pkg2/lab1_pkg2.egg-info/SOURCES.txt'
+[0.581s] running build
+[0.581s] running build_py
+[0.581s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build
+[0.581s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build/lib
+[0.581s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build/lib/lab1_pkg2
+[0.581s] copying lab1_pkg2/__init__.py -> /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build/lib/lab1_pkg2
+[0.581s] running install
+[0.581s] running install_lib
+[0.582s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages/lab1_pkg2
+[0.582s] copying /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build/lib/lab1_pkg2/__init__.py -> /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages/lab1_pkg2
+[0.582s] byte-compiling /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages/lab1_pkg2/__init__.py to __init__.cpython-310.pyc
+[0.582s] running install_data
+[0.582s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/share/ament_index
+[0.582s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/share/ament_index/resource_index
+[0.583s] creating /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/share/ament_index/resource_index/packages
+[0.583s] copying resource/lab1_pkg2 -> /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/share/ament_index/resource_index/packages
+[0.583s] copying package.xml -> /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/share/lab1_pkg2
+[0.583s] running install_egg_info
+[0.584s] Copying ../../build/lab1_pkg2/lab1_pkg2.egg-info to /home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages/lab1_pkg2-0.0.0-py3.10.egg-info
+[0.584s] running install_scripts
+[0.597s] writing list of installed files to '/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/install.log'
+[0.609s] Invoked command in '/home/imdannyvilla/f1tenth_labs/lab1_ws/src/lab1_pkg2' returned '0': PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/imdannyvilla/f1tenth_labs/lab1_ws/install/lab1_pkg2/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lab1_pkg2 build --build-base /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/build install --record /home/imdannyvilla/f1tenth_labs/lab1_ws/build/lab1_pkg2/install.log --single-version-externally-managed install_data
